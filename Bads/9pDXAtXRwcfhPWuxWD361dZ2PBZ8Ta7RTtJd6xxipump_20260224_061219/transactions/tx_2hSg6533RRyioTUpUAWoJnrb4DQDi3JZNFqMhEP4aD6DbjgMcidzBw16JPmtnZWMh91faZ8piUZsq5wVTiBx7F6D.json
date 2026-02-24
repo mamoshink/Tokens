@@ -1,0 +1,171 @@
+{
+  "slot": 400639912,
+  "transaction": {
+    "signatures": [
+      "2hSg6533RRyioTUpUAWoJnrb4DQDi3JZNFqMhEP4aD6DbjgMcidzBw16JPmtnZWMh91faZ8piUZsq5wVTiBx7F6D"
+    ],
+    "message": {
+      "accountKeys": [
+        {
+          "pubkey": "6msig6Rwkxjzj9Gpm76cgrfGS7zZokQ8dDF3gjsVRDGy",
+          "writable": true,
+          "signer": true,
+          "source": "transaction"
+        },
+        {
+          "pubkey": "G4Jz7XL7j6pqhnXPdEAQXHPP9SWbVVNztk6b22RoY1cU",
+          "writable": true,
+          "signer": false,
+          "source": "transaction"
+        },
+        {
+          "pubkey": "9pDXAtXRwcfhPWuxWD361dZ2PBZ8Ta7RTtJd6xxipump",
+          "writable": true,
+          "signer": false,
+          "source": "transaction"
+        },
+        {
+          "pubkey": "AxiomDotTrade1111111111111111111111EventLog",
+          "writable": true,
+          "signer": false,
+          "source": "transaction"
+        },
+        {
+          "pubkey": "ComputeBudget111111111111111111111111111111",
+          "writable": false,
+          "signer": false,
+          "source": "transaction"
+        },
+        {
+          "pubkey": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "writable": false,
+          "signer": false,
+          "source": "transaction"
+        },
+        {
+          "pubkey": "11111111111111111111111111111111",
+          "writable": false,
+          "signer": false,
+          "source": "transaction"
+        }
+      ],
+      "recentBlockhash": "HQgByJrJkDb5BMCovx193TatGDUUSH2MzLvNYrANsvLq",
+      "instructions": [
+        {
+          "programId": "ComputeBudget111111111111111111111111111111",
+          "accounts": [],
+          "data": "FRM6qD",
+          "stackHeight": 1
+        },
+        {
+          "programId": "ComputeBudget111111111111111111111111111111",
+          "accounts": [],
+          "data": "3QCwqmHZ4mdq",
+          "stackHeight": 1
+        },
+        {
+          "program": "spl-token",
+          "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "parsed": {
+            "info": {
+              "account": "G4Jz7XL7j6pqhnXPdEAQXHPP9SWbVVNztk6b22RoY1cU",
+              "amount": "1060333093",
+              "authority": "6msig6Rwkxjzj9Gpm76cgrfGS7zZokQ8dDF3gjsVRDGy",
+              "mint": "9pDXAtXRwcfhPWuxWD361dZ2PBZ8Ta7RTtJd6xxipump"
+            },
+            "type": "burn"
+          },
+          "stackHeight": 1
+        },
+        {
+          "program": "spl-token",
+          "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "parsed": {
+            "info": {
+              "account": "G4Jz7XL7j6pqhnXPdEAQXHPP9SWbVVNztk6b22RoY1cU",
+              "destination": "6msig6Rwkxjzj9Gpm76cgrfGS7zZokQ8dDF3gjsVRDGy",
+              "owner": "6msig6Rwkxjzj9Gpm76cgrfGS7zZokQ8dDF3gjsVRDGy"
+            },
+            "type": "closeAccount"
+          },
+          "stackHeight": 1
+        },
+        {
+          "program": "system",
+          "programId": "11111111111111111111111111111111",
+          "parsed": {
+            "info": {
+              "destination": "AxiomDotTrade1111111111111111111111EventLog",
+              "lamports": 0,
+              "source": "6msig6Rwkxjzj9Gpm76cgrfGS7zZokQ8dDF3gjsVRDGy"
+            },
+            "type": "transfer"
+          },
+          "stackHeight": 1
+        }
+      ]
+    }
+  },
+  "meta": {
+    "err": null,
+    "status": {
+      "Ok": null
+    },
+    "fee": 13500,
+    "preBalances": [
+      987261665,
+      2074080,
+      3876720,
+      2000010562,
+      1,
+      56791538,
+      1
+    ],
+    "postBalances": [
+      989322245,
+      0,
+      3876720,
+      2000010562,
+      1,
+      56791538,
+      1
+    ],
+    "innerInstructions": [],
+    "logMessages": [
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb invoke [1]",
+      "Program log: Instruction: Burn",
+      "Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb consumed 1594 of 8200 compute units",
+      "Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success",
+      "Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb invoke [1]",
+      "Program log: Instruction: CloseAccount",
+      "Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb consumed 1380 of 6606 compute units",
+      "Program TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb success",
+      "Program 11111111111111111111111111111111 invoke [1]",
+      "Program 11111111111111111111111111111111 success"
+    ],
+    "preTokenBalances": [
+      {
+        "accountIndex": 1,
+        "mint": "9pDXAtXRwcfhPWuxWD361dZ2PBZ8Ta7RTtJd6xxipump",
+        "uiTokenAmount": {
+          "uiAmount": 1060.333093,
+          "decimals": 6,
+          "amount": "1060333093",
+          "uiAmountString": "1060.333093"
+        },
+        "owner": "6msig6Rwkxjzj9Gpm76cgrfGS7zZokQ8dDF3gjsVRDGy",
+        "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+      }
+    ],
+    "postTokenBalances": [],
+    "rewards": [],
+    "computeUnitsConsumed": 3424,
+    "costUnits": 5697
+  },
+  "version": "legacy",
+  "blockTime": 1771241571
+}

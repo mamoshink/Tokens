@@ -1,0 +1,261 @@
+{
+  "blockTime": 1771866452,
+  "meta": {
+    "computeUnitsConsumed": 11329,
+    "costUnits": 17201,
+    "err": {
+      "InstructionError": [
+        3,
+        {
+          "Custom": 3012
+        }
+      ]
+    },
+    "fee": 205000,
+    "innerInstructions": [],
+    "logMessages": [
+      "Program 11111111111111111111111111111111 invoke [1]",
+      "Program 11111111111111111111111111111111 success",
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+      "Program ComputeBudget111111111111111111111111111111 success",
+      "Program 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P invoke [1]",
+      "Program log: Instruction: Sell",
+      "Program log: AnchorError caused by account: associated_user. Error Code: AccountNotInitialized. Error Number: 3012. Error Message: The program expected this account to be already initialized.",
+      "Program 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P consumed 10879 of 99550 compute units",
+      "Program 6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P failed: custom program error: 0xbc4"
+    ],
+    "postBalances": [
+      209749666,
+      28240459,
+      0,
+      5760359119812,
+      4044081154,
+      7937594613,
+      2074080,
+      1,
+      6433428313,
+      1,
+      56791538,
+      1159717,
+      4082382114,
+      26299733,
+      168186856,
+      3869760
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 6,
+        "mint": "Ghz355EqzanbAJm9XqdXUZoDiDqFcVdGfnEKvB73pump",
+        "owner": "C41ZR8XjC5Wb5sBpGGjHf9p6LeecjGydtzPfe6t4dLwG",
+        "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "uiTokenAmount": {
+          "amount": "775542140592693",
+          "decimals": 6,
+          "uiAmount": 775542140.592693,
+          "uiAmountString": "775542140.592693"
+        }
+      }
+    ],
+    "preBalances": [
+      209954666,
+      28240459,
+      0,
+      5760359119812,
+      4044081154,
+      7937594613,
+      2074080,
+      1,
+      6433428313,
+      1,
+      56791538,
+      1159717,
+      4082382114,
+      26299733,
+      168186856,
+      3869760
+    ],
+    "preTokenBalances": [
+      {
+        "accountIndex": 6,
+        "mint": "Ghz355EqzanbAJm9XqdXUZoDiDqFcVdGfnEKvB73pump",
+        "owner": "C41ZR8XjC5Wb5sBpGGjHf9p6LeecjGydtzPfe6t4dLwG",
+        "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "uiTokenAmount": {
+          "amount": "775542140592693",
+          "decimals": 6,
+          "uiAmount": 775542140.592693,
+          "uiAmountString": "775542140.592693"
+        }
+      }
+    ],
+    "rewards": [],
+    "status": {
+      "Err": {
+        "InstructionError": [
+          3,
+          {
+            "Custom": 3012
+          }
+        ]
+      }
+    }
+  },
+  "slot": 402230100,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        {
+          "pubkey": "CFMrxtnqqvxcsV8ayDVQgFzuhXV2yzodkutBDDCLXTFz",
+          "signer": true,
+          "source": "transaction",
+          "writable": true
+        },
+        {
+          "pubkey": "2yQAHDx5hptm6uPiHC33WT9ZxtdFNY84oeGoa9RWZdUa",
+          "signer": false,
+          "source": "transaction",
+          "writable": true
+        },
+        {
+          "pubkey": "5zaidcwMicpLhQxCsMPzaygry5phhSLppeKRm5kHCmUr",
+          "signer": false,
+          "source": "transaction",
+          "writable": true
+        },
+        {
+          "pubkey": "7hTckgnGnLQR6sdH7YkqFTAA7VwTfYFaZ6EhEsU3saCX",
+          "signer": false,
+          "source": "transaction",
+          "writable": true
+        },
+        {
+          "pubkey": "9bnz4RShgq1hAnLnZbP8kbgBg1kEmcJBYQq3gQbmnSta",
+          "signer": false,
+          "source": "transaction",
+          "writable": true
+        },
+        {
+          "pubkey": "C41ZR8XjC5Wb5sBpGGjHf9p6LeecjGydtzPfe6t4dLwG",
+          "signer": false,
+          "source": "transaction",
+          "writable": true
+        },
+        {
+          "pubkey": "DQYUZtES3N8BWzRee4983P3NQQNmNMkDCe9zZcPQthVN",
+          "signer": false,
+          "source": "transaction",
+          "writable": true
+        },
+        {
+          "pubkey": "11111111111111111111111111111111",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "ComputeBudget111111111111111111111111111111",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "8Wf5TiAheLUqBrKXeYg2JtAFFMWtKdG2BSFgqUcPVwTt",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "Ce6TQqeHC9p8KetsN6JsjHK7UTZk7nasjjnr7XxXp9F1",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        },
+        {
+          "pubkey": "Ghz355EqzanbAJm9XqdXUZoDiDqFcVdGfnEKvB73pump",
+          "signer": false,
+          "source": "transaction",
+          "writable": false
+        }
+      ],
+      "instructions": [
+        {
+          "parsed": {
+            "info": {
+              "destination": "9bnz4RShgq1hAnLnZbP8kbgBg1kEmcJBYQq3gQbmnSta",
+              "lamports": 200000,
+              "source": "CFMrxtnqqvxcsV8ayDVQgFzuhXV2yzodkutBDDCLXTFz"
+            },
+            "type": "transfer"
+          },
+          "program": "system",
+          "programId": "11111111111111111111111111111111",
+          "stackHeight": 1
+        },
+        {
+          "accounts": [],
+          "data": "JC3gyu",
+          "programId": "ComputeBudget111111111111111111111111111111",
+          "stackHeight": 1
+        },
+        {
+          "accounts": [],
+          "data": "3axL5qdEKYoR",
+          "programId": "ComputeBudget111111111111111111111111111111",
+          "stackHeight": 1
+        },
+        {
+          "accounts": [
+            "4wTV1YmiEkRvAtNtsSGPtUrqRYQMe5SKy2uB4Jjaxnjf",
+            "7hTckgnGnLQR6sdH7YkqFTAA7VwTfYFaZ6EhEsU3saCX",
+            "Ghz355EqzanbAJm9XqdXUZoDiDqFcVdGfnEKvB73pump",
+            "C41ZR8XjC5Wb5sBpGGjHf9p6LeecjGydtzPfe6t4dLwG",
+            "DQYUZtES3N8BWzRee4983P3NQQNmNMkDCe9zZcPQthVN",
+            "5zaidcwMicpLhQxCsMPzaygry5phhSLppeKRm5kHCmUr",
+            "CFMrxtnqqvxcsV8ayDVQgFzuhXV2yzodkutBDDCLXTFz",
+            "11111111111111111111111111111111",
+            "2yQAHDx5hptm6uPiHC33WT9ZxtdFNY84oeGoa9RWZdUa",
+            "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "Ce6TQqeHC9p8KetsN6JsjHK7UTZk7nasjjnr7XxXp9F1",
+            "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+            "8Wf5TiAheLUqBrKXeYg2JtAFFMWtKdG2BSFgqUcPVwTt",
+            "pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ"
+          ],
+          "data": "5jRcjdixRUDE5RxJCpMZZKhPts7y9ZJWB",
+          "programId": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+          "stackHeight": 1
+        }
+      ],
+      "recentBlockhash": "B2dVXyeak6QDu2DFRgZGBoZ56CwYrzxguEfQyoWr361g"
+    },
+    "signatures": [
+      "4H4qwJFFLMBpmXcFUxkoBExrKSyUV85xcSjFQzR2jZ3VAynyF4B8xEK5YK4iRjnnJWUFzg9mKRCg8bQBdyMJ1BEb"
+    ]
+  },
+  "version": "legacy"
+}
